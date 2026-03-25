@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧠 Спокойно — платформа психологической поддержки
 
-## Getting Started
+Современный лендинг для сервиса психологической помощи.
+Проект демонстрирует навыки адаптивной верстки, работы с компонентами и построения UI на современном стеке.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 О проекте
+
+«Спокойно» — это концепт онлайн-платформы, которая помогает:
+
+- подобрать психолога;
+- отслеживать эмоциональное состояние;
+- записываться на сессии;
+- получать поддержку в удобном формате.
+
+Проект выполнен как **landing page**, приближенный к реальному продукту.
+
+---
+
+## 🛠️ Технологии
+
+- **Next.js (App Router)**
+- **TypeScript**
+- **Tailwind CSS**
+- **Framer Motion**
+- **lucide-react**
+
+---
+
+## ✨ Функциональность
+
+- 📱 Адаптивная верстка (mobile / tablet / desktop)
+- 🍔 Мобильное меню (бургер)
+- 🎨 Современный UI с градиентами и glass-эффектами
+- 🧩 Компонентная архитектура
+- 🧠 Секция специалистов с изображениями
+- ❓ FAQ с раскрывающимися элементами
+- 📝 Форма заявки (UI)
+- 🎯 CTA-блоки для конверсии
+- ⚡ Плавные hover-эффекты
+
+---
+
+## 📂 Структура проекта
+
+```
+src/
+  app/
+    page.tsx
+    layout.tsx
+    globals.css
+
+  components/
+    Header.tsx
+    Hero.tsx
+    Features.tsx
+    HowItWorks.tsx
+    Specialists.tsx
+    Testimonials.tsx
+    Pricing.tsx
+    FAQ.tsx
+    ContactForm.tsx
+    CTA.tsx
+    Footer.tsx
+
+public/
+  images/
+  logo.png
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧑‍💻 Запуск проекта
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Открой в браузере:
 
-To learn more about Next.js, take a look at the following resources:
+```
+http://localhost:3000
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎯 Цель проекта
 
-## Deploy on Vercel
+- Практика современной frontend-разработки
+- Демонстрация навыков UI/UX
+- Работа с компонентной архитектурой
+- Подготовка проекта для портфолио
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔥 Что можно улучшить
+
+- Подключить backend (API / форма отправки)
+- Добавить анимации через Framer Motion
+- Реализовать тёмную тему
+- Добавить авторизацию
+- Интегрировать реальные данные
